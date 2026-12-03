@@ -1,5 +1,10 @@
 # Prompt History for Claude Code (Kate)
 
+> **Moved to [kate-plugin-pack](https://github.com/michalcampr/kate-plugin-pack).** This plugin is
+> now developed and released there, together with the other Kate plugins. Its package replaces
+> this one: install it from the pack's Releases and apt removes the old package. This repository
+> is archived.
+
 A [Kate](https://kate-editor.org) plugin that adds a **Prompt History** tool view: your prompts to
 [Claude Code](https://claude.com/claude-code) in the current project, each with the first line of
 Claude's final answer.
